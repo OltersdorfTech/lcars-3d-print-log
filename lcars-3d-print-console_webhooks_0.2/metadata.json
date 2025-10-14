@@ -1,0 +1,5 @@
+{
+  "name": "LCARS 3D Print Console",
+  "description": "A 3D printer log and estimator with a futuristic LCARS interface. Track multi-material prints across multiple printers and get AI-powered estimates for new projects.",
+  "requestFramePermissions": []
+}
